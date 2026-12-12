@@ -1,4 +1,4 @@
-package Test;
+package app;
 
 public class Main {
 
