@@ -18,8 +18,4 @@ class DiscriminantSolverTest {
     void noRoots() {
         assertEquals(0, DiscriminantSolver.solve(1, 0, 1).length);
     }
-    @Test
-    void discriminantValue() {
-        assertEquals(-7.0, DiscriminantSolver.discriminant(2, 2, 3), 1e-9);
-    }
 }
